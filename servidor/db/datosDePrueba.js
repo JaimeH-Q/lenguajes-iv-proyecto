@@ -87,6 +87,7 @@ export function cargarDatosDePrueba() {
       descripcion:
         'Tienda con carrito de compras, panel para cargar productos y control de stock. Hecha con React en el frontend y Node.js con MySQL en el backend.',
       tecnologias: 'React, Node.js, Express, MySQL',
+      imagen: 'tienda-online.jpg',
       linkRepo: 'https://github.com/',
     })
     const turnos = proyectos.crear({
@@ -94,6 +95,7 @@ export function cargarDatosDePrueba() {
       descripcion:
         'Aplicación para que un consultorio maneje sus turnos: los pacientes reservan desde la web y el consultorio los confirma desde un panel.',
       tecnologias: 'React, Bootstrap, Node.js, SQLite',
+      imagen: 'sistema-turnos.jpg',
       linkRepo: 'https://github.com/',
     })
     const herramientas = proyectos.crear({
@@ -101,6 +103,7 @@ export function cargarDatosDePrueba() {
       descripcion:
         'Un conjunto de herramientas simples hechas con JavaScript puro, para mostrar manejo del DOM y eventos.',
       tecnologias: 'HTML, CSS, JavaScript',
+      imagen: 'herramientas-chiquitas.jpg',
       linkRepo: 'https://github.com/',
     })
 
@@ -119,14 +122,14 @@ export function cargarDatosDePrueba() {
     demos.crear({
       proyectoId: tienda.id,
       titulo: 'Carrito de compras',
-      descripcion: 'Versión de prueba del carrito (link de ejemplo).',
-      linkDemo: 'https://example.com/',
+      descripcion: 'Versión de prueba del carrito con selección de productos y total.',
+      linkDemo: '/demos/carrito.html',
     })
     demos.crear({
       proyectoId: turnos.id,
       titulo: 'Reserva de turnos',
-      descripcion: 'Versión de prueba de la reserva (link de ejemplo).',
-      linkDemo: 'https://example.com/',
+      descripcion: 'Versión de prueba de la reserva de turnos con fecha y horario.',
+      linkDemo: '/demos/turnos.html',
     })
 
     // Consultas (con sus correos, como si hubieran pasado de verdad)
